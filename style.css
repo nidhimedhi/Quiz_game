@@ -1,0 +1,101 @@
+/* ===== General Styles ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    color: #fff;
+}
+
+/* ===== Quiz Container ===== */
+.quiz-container {
+    background: rgba(255, 255, 255, 0.95);
+    color: #333;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    width: 450px;
+    max-width: 90%;
+    transition: transform 0.3s ease;
+}
+
+.quiz-container:hover {
+    transform: scale(1.03);
+}
+
+.quiz-container h1 {
+    font-weight: 600;
+    margin-bottom: 20px;
+    color: #4e54c8;
+}
+
+/* ===== Question Text ===== */
+#question {
+    font-size: 1.2em;
+    margin-bottom: 20px;
+}
+
+/* ===== Answer Buttons ===== */
+.btn-container button {
+    display: block;
+    margin: 10px auto;
+    padding: 12px 25px;
+    width: 90%;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 12px;
+    border: none;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    background: linear-gradient(90deg, #ff758c 0%, #ff7eb3 100%);
+    color: #fff;
+}
+
+.btn-container button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.correct {
+    background: linear-gradient(90deg, #00b09b, #96c93d);
+    color: #fff;
+}
+
+.wrong {
+    background: linear-gradient(90deg, #ff416c, #ff4b2b);
+    color: #fff;
+}
+
+/* ===== Next Button ===== */
+#next-btn {
+    padding: 12px 30px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(90deg, #4e54c8, #8f94fb);
+    color: #fff;
+    font-weight: 600;
+    font-size: 16px;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: none;
+}
+
+#next-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* ===== Score ===== */
+#score {
+    margin-top: 15px;
+    font-weight: 600;
+    font-size: 18px;
+    color: #4e54c8;
+}
